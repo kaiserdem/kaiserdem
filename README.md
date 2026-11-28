@@ -20,7 +20,7 @@
 
 ## Stack
 
-Swift · SwiftUI · UIKit · Combine · Swift Concurrency · RxSwift · TCA · MVVM-C · Clean Architecture · Realm · Core Data · GraphQL · StoreKit · XCTest · Swift Testing · CI/CD (Codemagic, GitHub Actions) · Claude · Cursor
+Swift · SwiftUI · UIKit · Combine · Swift Concurrency · RxSwift · TCA · MVVM-C · Clean Architecture · Realm · Core Data · GraphQL · StoreKit · XCTest · Swift Testing · CI/CD & release automation (Codemagic) · Claude · Cursor
 
 ## Contact
 
