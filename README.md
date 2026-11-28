@@ -2,10 +2,11 @@
 
 **Senior iOS Engineer · Product Engineer** — 7+ years building native iOS apps with Swift, from idea to App Store.
 
-- 🧳 3 years on **TPG**, a B2B travel app (bus & air tickets) for a major Ukrainian tour operator — built from scratch (UIKit, RxSwift, MVVM-C, Clean Architecture)
-- 🎯 **GGbet** — high-load betting app (RxSwift, GraphQL, Realm)
+- 🧳 **TPG** — B2B travel app (bus & air tickets) for a major Ukrainian tour operator, built from scratch: architecture, business logic, iPhone & iPad (UIKit, RxSwift, MVVM-C, Clean Architecture)
+- 🎯 **GGbet** — high-load betting app with 10k+ daily active users (RxSwift, GraphQL, Realm)
 - 🚗 **[Carfolio AI](https://apps.apple.com/us/app/carfolio-ai/id6792903348)** — my own app on the App Store: idea, design, development and releases
-- 🇺🇦 Initiated **[Liniya 24](https://liniya-24.vercel.app)** — a volunteer emergency-help app for Ukraine; built the first MVP and keep contributing
+- 🇺🇦 Founder & founding engineer of **[Liniya 24](https://liniya-24.vercel.app)** — a volunteer emergency-help app for Ukraine: came up with the idea, designed the safety protocols and data schema, built the first MVP; now building the native iOS client on a modular SwiftUI architecture
+- 🤖 AI-assisted development with Claude and Cursor; CI/CD and release automation
 - 📍 Based in France (CET) · open to remote iOS roles
 
 ## Featured projects
@@ -19,7 +20,7 @@
 
 ## Stack
 
-Swift · SwiftUI · UIKit · Combine · Swift Concurrency · RxSwift · TCA · MVVM-C · Clean Architecture · Realm · Core Data · GraphQL · StoreKit · XCTest · CI/CD (Codemagic)
+Swift · SwiftUI · UIKit · Combine · Swift Concurrency · RxSwift · TCA · MVVM-C · Clean Architecture · Realm · Core Data · GraphQL · StoreKit · XCTest · Swift Testing · CI/CD (Codemagic, GitHub Actions) · Claude · Cursor
 
 ## Contact
 
