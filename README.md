@@ -1,4 +1,4 @@
-**Senior iOS Engineer · Product Engineer** — 7+ years building native iOS apps with Swift, from idea to App Store.
+**Senior iOS Engineer · Product Engineer** — building native iOS apps with Swift, from idea to App Store.
 
 - 🧳 **TPG** — B2B platform for selling tour packages, for a major Ukrainian tour operator; built the iOS app from scratch: architecture, business logic, iPhone & iPad
 - 🎯 **GGbet** — high-load betting app with 10k+ daily active users (RxSwift, GraphQL, Realm)
