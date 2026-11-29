@@ -16,6 +16,8 @@
 | [SwiftUIReduxTemplate](https://github.com/kaiserdem/SwiftUIReduxTemplate) | Redux store bridged into SwiftUI with Observation, middleware and commands |
 | [MovieAppTCA](https://github.com/kaiserdem/MovieAppTCA) | The Composable Architecture, dependency clients, `TestStore` tests |
 | [STDesignSystem](https://github.com/kaiserdem/STDesignSystem) | SwiftUI design system as a Swift package: tokens, dark mode, Dynamic Type |
+| [CustomTabKit](https://github.com/kaiserdem/CustomTabKit) | Reusable Swift package: custom tab bar, per-tab navigation stacks, type-safe deep links |
+| [senior-ios-interview-prep](https://github.com/kaiserdem/senior-ios-interview-prep) | Senior iOS interview prep: 13 topics with tested Swift examples |
 
 ## Stack
 
