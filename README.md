@@ -2,7 +2,7 @@
 
 **Senior iOS Engineer · Product Engineer** — 7+ years building native iOS apps with Swift, from idea to App Store.
 
-- 🧳 **TPG** — B2B travel app (bus & air tickets) for a major Ukrainian tour operator, built from scratch: architecture, business logic, iPhone & iPad (UIKit, RxSwift, MVVM-C, Clean Architecture)
+- 🧳 **TPG** — B2B platform for selling tour packages, for a major Ukrainian tour operator; built the iOS app from scratch: architecture, business logic, iPhone & iPad
 - 🎯 **GGbet** — high-load betting app with 10k+ daily active users (RxSwift, GraphQL, Realm)
 - 🚗 **[Carfolio AI](https://apps.apple.com/us/app/carfolio-ai/id6792903348)** — my own app on the App Store: idea, design, development and releases
 - 🇺🇦 Founder & founding engineer of **[Liniya 24](https://liniya-24.vercel.app)** — a volunteer emergency-help app for Ukraine: came up with the idea, designed the safety protocols and data schema, built the first MVP; now building the native iOS client on a modular SwiftUI architecture
