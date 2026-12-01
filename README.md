@@ -3,9 +3,9 @@
 - 🧳 **TPG** — B2B platform for selling tour packages, for a major Ukrainian tour operator; built the iOS app from scratch: architecture, business logic, iPhone & iPad
 - 🎯 **GGbet** — high-load betting app with 10k+ daily active users (RxSwift, GraphQL, Realm)
 - 🚗 **[Carfolio AI](https://apps.apple.com/us/app/carfolio-ai/id6792903348)** — my own app on the App Store: idea, design, development and releases
-- 🇺🇦 Technical lead for the iOS app of **[Liniya 24](https://liniya-24.vercel.app)** — a volunteer emergency-help app for Ukraine: designed the core protocols and data schema, built the first MVP, now building the native iOS client on a modular SwiftUI architecture
-- 🌐 Beyond native iOS: cross-platform apps with React Native (TypeScript), and on Liniya 24 the Vite/TypeScript web app and the Node.js/PostgreSQL data collector (parser accuracy, tests)
-- 🤖 AI-assisted development with Claude and Cursor; CI/CD and release automation
+- 💼 **Independent contractor (since 2025)** — native iOS apps for FinTech, entertainment, health & fitness and utilities clients (SwiftUI, Combine, TCA, Swift Concurrency); a custom ChatGPT client with OpenAI & WhatsApp APIs, Speech and Vision; in-app purchases, A/B tests, Remote Config, Amplitude, AppsFlyer; full delivery through App Store review
+- 🌐 Beyond native iOS: cross-platform apps with React Native (TypeScript)
+- 🤖 AI-assisted development with Claude and Cursor; CI/CD and release automation with Codemagic
 - 📍 Based in France (CET) · open to remote iOS roles
 
 ## Featured projects
